@@ -39,7 +39,7 @@
 
 - [Sourcetree 가이드](./Git_GitHub/04_Sourcetree/01_Sourcetree_Guide.md)
 - [GitFlow 정의, 흐름](./Git_GitHub/04_Sourcetree/02_GitFlow.md)
-- [Sourcetree GitFlow 실습](./Git_GitHub/04_Sourcetree/03_Soucetree_GitFlow_prac.md)
+- [Sourcetree GitFlow 실습](./Git_GitHub/04_Sourcetree/03_Sourcetree_GitFlow_prac.md)
 - [Sourcetree Rebase 실습](./Git_GitHub/04_Sourcetree/04_Sourcetree_Rebase_prac.md)
 
 <br>
