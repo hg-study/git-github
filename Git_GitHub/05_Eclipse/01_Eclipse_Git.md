@@ -17,290 +17,305 @@
 
 ### Java 프로젝트와 클래스
 
-> Eclipse에서 `File, New, Java Project`로 프로젝트를 만든다. 예제의 프로젝트 이름은 `fullstack_support`이고 JRE는 `JavaSE-21`, 소스와 클래스 파일은 폴더를 나누는 기본 설정(`Create separate folders for sources and class files`)을 쓴다. `src`에서 오른쪽 마우스, `New, Package`로 패키지(`Ch00`)를 만들고 `New, Class`로 클래스(`C01Master`)를 만든다.
+> Git으로 관리할 Java 프로젝트와 클래스를 만든다.
 
 <br>
 
-![](../../.github/images/Eclipse/NewJavaProject.png)
+`File, New, Java Project`에서 이름은 `fullstack_support`, JRE는 `JavaSE-21`로 두고 프로젝트를 만든다.
+
+![Java 프로젝트와 클래스](../../.github/images/Eclipse/NewJavaProject.png)
 
 <br>
 
-![](../../.github/images/Eclipse/NewPackageMenu.png)
+`src`에서 오른쪽 마우스, `New, Package`를 선택한다.
+
+![Java 프로젝트와 클래스](../../.github/images/Eclipse/NewPackageMenu.png)
 
 <br>
 
+이름을 `Ch00`으로 해 패키지를 만든다. 같은 이름이 있으면 `Package already exists.` 오류가 난다.
 
-패키지 이름이 이미 있으면 `Package already exists.` 오류가 나온다. 클래스를 만들 때는 `public static void main(String[] args)`에 체크해 실행 메서드를 함께 만든다. 패키지 이름을 대문자로 시작하면 소문자로 시작하라는 경고가 나오지만 만들 수 있다.
-
-<br>
-
-![](../../.github/images/Eclipse/NewPackageDialog.png)
+![Java 프로젝트와 클래스](../../.github/images/Eclipse/NewPackageDialog.png)
 
 <br>
 
-![](../../.github/images/Eclipse/NewClassMenu.png)
+만든 `Ch00`에서 `New, Class`를 선택한다.
+
+![Java 프로젝트와 클래스](../../.github/images/Eclipse/NewClassMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/NewClassDialog.png)
+이름은 `C01Master`로 하고 `main` 메서드를 체크해 클래스를 만든다.
+
+![Java 프로젝트와 클래스](../../.github/images/Eclipse/NewClassDialog.png)
 
 <br>
-
 
 ---
 
 ### 인코딩 설정
 
-> 한글이 깨지지 않도록 문자 인코딩을 UTF-8로 맞춘다. `Window, Preferences`의 `General, Workspace`에서 `Text file encoding`을 기본값(`MS949`)에서 `Other: UTF-8`로 바꾸고 `Apply and Close`를 누른다. 과제 제출 때는 UTF-8로 확인했다는 스크린샷이 필요하다.
+> 한글이 깨지지 않게 인코딩을 UTF-8로 바꾼다.
 
 <br>
 
-![](../../.github/images/Eclipse/WindowPreferencesMenu.png)
+`Window, Preferences...`를 연다.
+
+![인코딩 설정](../../.github/images/Eclipse/WindowPreferencesMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/EncodingSetting.png)
+`General, Workspace`에서 `Text file encoding`을 `UTF-8`로 바꾸고 적용한다.
+
+![인코딩 설정](../../.github/images/Eclipse/EncodingSetting.png)
 
 <br>
 
+`C01Master`에 출력문을 작성한다.
 
-설정 후 `C01Master`에 `System.out.println("V0.0 Master(조장: 홍길동)");`를 작성한다.
-
-<br>
-
-![](../../.github/images/Eclipse/CodeEditor.png)
+![인코딩 설정](../../.github/images/Eclipse/CodeEditor.png)
 
 <br>
-
 
 ---
 
 ### Git 저장소 만들기
 
-> 프로젝트에서 오른쪽 마우스, `Team, Share Project...`를 선택하고 `Use or create repository in parent folder of project`를 체크한 뒤 `Create Repository`를 누르면 프로젝트 폴더에 `.git`이 만들어진다. `Repository` 열에 `.git`이 나타나면 `Finish`를 누른다. Eclipse 작업 공간 안에 저장소를 만드는 것은 권장하지 않는다는 경고가 나온다.
+> 프로젝트를 Git 저장소로 만든다.
 
 <br>
 
-![](../../.github/images/Eclipse/CreateRepository.png)
+`Team, Share Project...`에서 `Use or create repository in parent folder of project`를 체크하고 `Create Repository`를 누른다.
+
+![Git 저장소 만들기](../../.github/images/Eclipse/CreateRepository.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ShareProjectDone.png)
+`Repository` 열에 `.git`이 생기면 `Finish`를 누른다.
+
+![Git 저장소 만들기](../../.github/images/Eclipse/ShareProjectDone.png)
 
 <br>
 
+프로젝트 이름 옆에 저장소와 브랜치가 표시되고, 커밋 전 파일에는 `?`가 붙는다.
 
-Share 후에는 프로젝트 이름 옆에 `[저장소 이름 master]`가 표시된다.
-
-<br>
-
-![](../../.github/images/Eclipse/ProjectTree.png)
+![Git 저장소 만들기](../../.github/images/Eclipse/ProjectTree.png)
 
 <br>
-
 
 ---
 
 ### Git 뷰 열기와 커밋
 
-> `Window, Show View, Other...`에서 `Git` 아래의 `Git Repositories`(저장소와 브랜치 목록)와 `Git Staging`(변경 파일과 커밋)을 연다. `History`도 같은 방법으로 열 수 있다.
+> Git 화면을 열고 첫 커밋을 만든다.
 
 <br>
 
-![](../../.github/images/Eclipse/ShowViewMenu.png)
+`Window, Show View, Other...`를 선택한다.
+
+![Git 뷰 열기와 커밋](../../.github/images/Eclipse/ShowViewMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ShowViewDialog.png)
+`Git Repositories`와 `Git Staging`을 연다.
+
+![Git 뷰 열기와 커밋](../../.github/images/Eclipse/ShowViewDialog.png)
 
 <br>
 
+파일을 `Staged Changes`로 옮기고 메시지를 써서 커밋하면 `master` 브랜치가 생긴다.
 
-`Git Staging`은 변경된 파일을 `Unstaged Changes`와 `Staged Changes`로 보여준다. 변경 파일(`.classpath`, `.gitignore`, `.project`, `C01Master.java` 등)을 Staged로 옮기고 `Commit Message`를 쓴 뒤 `Commit`을 누른다. 예제의 커밋 메시지는 `V0.0 Master(조장: 홍길동)`이다.
-
-<br>
-
-![](../../.github/images/Eclipse/GitStagingView.png)
+![Git 뷰 열기와 커밋](../../.github/images/Eclipse/GitStagingView.png)
 
 <br>
-
 
 ---
 
 ### 브랜치 만들기
 
-> 프로젝트에서 오른쪽 마우스, `Team, Switch To, New Branch...`를 선택하고 `Source`(`master`)와 `Branch name`(`develop`)을 입력한다. `Check out new branch`를 체크하면 만든 브랜치로 바로 이동한다.
+> 작업용 브랜치 `develop`을 만들어 커밋한다.
 
 <br>
 
-![](../../.github/images/Eclipse/TeamMenu.png)
+프로젝트에서 `Team, Switch To, New Branch...`를 선택한다.
+
+![브랜치 만들기](../../.github/images/Eclipse/TeamMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/CreateBranchDevelop.png)
+`master`를 바탕으로 `develop`을 만들고, `Check out new branch`를 체크해 바로 이동한다.
+
+![브랜치 만들기](../../.github/images/Eclipse/CreateBranchDevelop.png)
 
 <br>
 
+`develop`에서 `New, Class`를 선택한다.
 
-`develop` 브랜치에서 새 클래스(`C02Develop`)를 만들어 `System.out.println("V0.1 Develop(조장: 홍길동)");`를 작성하고 `V0.1 Develop`으로 커밋한다.
-
-<br>
-
-![](../../.github/images/Eclipse/NewClassMenuDevelop.png)
+![브랜치 만들기](../../.github/images/Eclipse/NewClassMenuDevelop.png)
 
 <br>
 
-![](../../.github/images/Eclipse/NewClassDialogDevelop.png)
+`C02Develop` 클래스를 만든다.
+
+![브랜치 만들기](../../.github/images/Eclipse/NewClassDialogDevelop.png)
 
 <br>
 
-![](../../.github/images/Eclipse/DevelopCode.png)
+출력문을 작성하고 `V0.1 Develop`으로 커밋한다.
+
+![브랜치 만들기](../../.github/images/Eclipse/DevelopCode.png)
 
 <br>
-
 
 ---
 
 ### 브랜치 병합
 
-> `master`로 이동(`Team, Switch To, master`)한 뒤 `Team, Merge...`를 선택해 합칠 브랜치(`develop`)를 고른다. `Merge options`는 `Commit`(병합 결과를 커밋), `No commit`, `Squash` 중에서, `Fast forward options`는 `If a fast-forward, create a merge commit`을 선택했다. 결과가 `Already-up-to-date`이면 이미 반영된 상태다.
+> `develop`의 작업을 `master`에 병합한다.
 
 <br>
 
-![](../../.github/images/Eclipse/MergeDialog.png)
+`Team, Switch To, master`로 이동한 뒤 `Team, Merge...`에서 `develop`을 고르고 `create a merge commit`을 선택한다.
+
+![브랜치 병합](../../.github/images/Eclipse/MergeDialog.png)
 
 <br>
 
-![](../../.github/images/Eclipse/MergeResult.png)
+`Already-up-to-date`는 이미 반영되어 있다는 결과다.
+
+![브랜치 병합](../../.github/images/Eclipse/MergeResult.png)
 
 <br>
 
+`Team, Show in History`로 커밋 흐름을 확인한다.
 
-병합 이력은 `Team, Show in History`(`History` 뷰)에서 확인한다.
-
-<br>
-
-![](../../.github/images/Eclipse/ShowInHistoryMenu.png)
+![브랜치 병합](../../.github/images/Eclipse/ShowInHistoryMenu.png)
 
 <br>
-
 
 ---
 
 ### GitHub 원격 저장소 연결
 
-> README 없이 만든 GitHub 저장소를 `Git Repositories` 뷰의 `Remotes`에서 `Create Remote...`로 연결한다. 이름은 `origin`으로 하고 `Configure push`를 선택한 뒤 `Create`를 누른다.
+> GitHub 저장소를 연결해 커밋을 올린다.
 
 <br>
 
-![](../../.github/images/Eclipse/RemotesMenu.png)
+README 없는 저장소를 GitHub에 만든 뒤, `Remotes`에서 `Create Remote...`를 선택한다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/RemotesMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/NewRemote.png)
+이름은 `origin`, 설정은 `Configure push`를 고른다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/NewRemote.png)
 
 <br>
 
+`Change...`를 누른다.
 
-`Configure push for remote 'origin'` 창에서 `Change...`를 눌러 저장소 주소(`https://github.com/계정/저장소.git`)를 입력한다. `Host`, `Repository path`, `Protocol(https)`는 주소를 입력하면 채워지고 `Authentication`에는 `User`와 `Password`를 입력한 뒤 `Store in Secure Store`를 체크하면 다음부터 입력하지 않아도 된다.
-
-<br>
-
-![](../../.github/images/Eclipse/ConfigurePush.png)
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/ConfigurePush.png)
 
 <br>
 
-![](../../.github/images/Eclipse/SourceGitRepository.png)
+저장소 주소와 로그인 정보를 넣고 `Store in Secure Store`를 체크한다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/SourceGitRepository.png)
 
 <br>
 
-
-<span style="color:brown">GitHub는 계정 비밀번호 대신 발급받은 토큰(Personal Access Token)을 `Password`에 입력한다. 토큰은 문서나 저장소에 남기지 않는다.</span>
-
-<br>
-
-URI가 설정되면 `Save and Push`로 올린다. 커밋 창에서는 `Author`와 `Committer`에 사용자 정보가 표시된다.
+<span style="color:brown">`Password`에는 계정 비밀번호가 아니라 Personal Access Token을 넣는다. 토큰은 문서나 저장소에 남기지 않는다.</span>
 
 <br>
 
-![](../../.github/images/Eclipse/ConfigurePushDone.png)
+`Save`로 설정을 저장한다. `Save and Push`는 바로 올린다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/ConfigurePushDone.png)
 
 <br>
 
-![](../../.github/images/Eclipse/CommitMessage.png)
+`Git Staging`에서 `Push HEAD...`를 누른다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/CommitMessage.png)
 
 <br>
 
+`master`를 원격의 `master`로 지정하고 `Configure upstream`을 체크한 뒤 푸시한다.
 
-`Push Branch master` 창에서 `Remote`는 `origin`, `Branch`는 `master`로 두고 `Configure upstream for push and pull`을 체크한 뒤 `Push`를 누른다. 결과 창에 `master -> master [new branch]`가 나오면 성공이다. 브랜치별로 따로 푸시해야 한다.
-
-<br>
-
-![](../../.github/images/Eclipse/PushBranch.png)
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/PushBranch.png)
 
 <br>
 
-![](../../.github/images/Eclipse/PushResult.png)
+`[new branch]`가 나오면 성공이다. `develop`도 따로 푸시한다.
+
+![GitHub 원격 저장소 연결](../../.github/images/Eclipse/PushResult.png)
 
 <br>
-
 
 ---
 
 ### 프로젝트 가져오기
 
-> 이미 있는 프로젝트는 `File, Import...`에서 `General, Existing Projects into Workspace`를 선택하고 `Select root directory`로 프로젝트가 있는 폴더를 지정하면 `Projects` 목록에 나타난다. 체크하고 `Finish`를 누르면 열린다.
+> 기존 프로젝트를 Eclipse로 가져온다.
 
 <br>
 
-![](../../.github/images/Eclipse/FileImportMenu.png)
+`File, Import...`를 선택한다.
+
+![프로젝트 가져오기](../../.github/images/Eclipse/FileImportMenu.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ImportWizard.png)
+`Existing Projects into Workspace`를 고른다.
+
+![프로젝트 가져오기](../../.github/images/Eclipse/ImportWizard.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ImportExistingProjects.png)
+프로젝트 폴더를 지정하고 목록에서 체크한 뒤 `Finish`를 누른다.
+
+![프로젝트 가져오기](../../.github/images/Eclipse/ImportExistingProjects.png)
 
 <br>
-
 
 ---
 
 ### 충돌 해결
 
-> 같은 파일의 같은 부분을 두 브랜치에서 다르게 고치고 병합하면 충돌(Conflict)이 난다. 예제는 `develop`과 `master`에서 `C01Master.java`에 서로 다른 출력문(`V0.2 develop`, `V0.2 Master`)을 추가하고 커밋한 뒤 `master`에서 병합했다. 병합할 대상을 먼저 선택한 상태에서 실행해야 한다.
+> 같은 부분을 두 브랜치에서 다르게 고쳐 충돌을 만들고 해결한다.
 
 <br>
 
-![](../../.github/images/Eclipse/ShowViewMenuConflict.png)
+`Window, Show View, Other...`를 선택한다.
+
+![충돌 해결](../../.github/images/Eclipse/ShowViewMenuConflict.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ShowViewDialogConflict.png)
+`Git Repositories`와 `Git Staging`을 연다.
+
+![충돌 해결](../../.github/images/Eclipse/ShowViewDialogConflict.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ConflictCodeMaster.png)
+`develop`에서 `C01Master`에 `V0.2 develop` 출력문을 넣어 커밋하고, `master`의 같은 자리에는 `V0.2 Master`를 넣어 커밋한다.
+
+![충돌 해결](../../.github/images/Eclipse/ConflictCodeMaster.png)
 
 <br>
 
+`master`에 `develop`을 병합한다.
 
-병합 결과가 `Conflicting`으로 나오면 충돌한 파일을 직접 고쳐야 한다.
-
-<br>
-
-![](../../.github/images/Eclipse/MergeDialogConflict.png)
+![충돌 해결](../../.github/images/Eclipse/MergeDialogConflict.png)
 
 <br>
 
-![](../../.github/images/Eclipse/MergeConflictResult.png)
+결과가 `Conflicting`으로 나온다.
+
+![충돌 해결](../../.github/images/Eclipse/MergeConflictResult.png)
 
 <br>
-
-
-충돌한 파일에는 충돌 표시가 들어간다.
 
 | **표시** | **의미** |
 | --- | --- |
@@ -310,85 +325,82 @@ URI가 설정되면 `Save and Push`로 올린다. 커밋 창에서는 `Author`�
 
 <br>
 
-![](../../.github/images/Eclipse/ConflictMarkers.png)
+파일에 생긴 위 표시를 지우고 남길 코드만 정리해 저장한다.
+
+![충돌 해결](../../.github/images/Eclipse/ConflictMarkers.png)
 
 <br>
 
+파일을 Staged로 올려 커밋한다. 병합 메시지는 자동으로 채워진다.
 
-표시를 지우고 남길 내용만 정리해 저장한 뒤 `Git Staging`에서 파일을 Staged로 올리고 커밋한다. 커밋 메시지에는 `Merge branch 'develop'`과 충돌한 파일 목록(`Conflicts: src/Ch00/C01Master.java`)이 자동으로 들어간다. `History`에서 병합 커밋이 `develop`, `master`, `HEAD`로 표시되는 것을 확인한다.
-
-<br>
-
-![](../../.github/images/Eclipse/CommitResolved.png)
+![충돌 해결](../../.github/images/Eclipse/CommitResolved.png)
 
 <br>
 
-![](../../.github/images/Eclipse/HistoryAfterMerge.png)
+`History`에서 병합 커밋을 확인한다.
+
+![충돌 해결](../../.github/images/Eclipse/HistoryAfterMerge.png)
 
 <br>
 
+`Push HEAD...`로 올린다.
 
-수정한 작업본은 `Push HEAD...`로 올린다. 브랜치별로 따로 푸시해야 한다.
-
-<br>
-
-![](../../.github/images/Eclipse/PushHead.png)
+![충돌 해결](../../.github/images/Eclipse/PushHead.png)
 
 <br>
-
 
 ---
 
 ### 협업 연습
 
-> 다른 사람의 GitHub 저장소를 `clone`해 Eclipse에서 열어 함께 작업한다. 원격 브랜치를 로컬로 받고 본인 브랜치를 만들어 작업한 뒤, GitHub에서 이슈를 열어 브랜치를 연결하고 푸시한다. 이슈를 닫고 풀리퀘스트(Pull Request)를 올려 확인받은 뒤 병합한다.
+> 팀 저장소를 받아 본인 브랜치에서 작업한다.
 
 <br>
 
 | **순서** | **설명** |
 | --- | --- |
-| 1 | 협업용 워크스페이스 폴더(`TEAM_GITHUBREPO`)를 정해 Eclipse를 실행(`Eclipse IDE Launcher`) |
-| 2 | 파일을 하나 만든 저장소를 `git clone`한 뒤 `File, Import, Existing Projects into Workspace`로 열기 |
-| 3 | `Git Repositories`에서 원격 브랜치(`origin/develop`)를 `Check Out as New Local Branch`로 받기 |
-| 4 | 브랜치 만들기 창에서 `Source`를 `origin/develop`으로 하고 이름을 입력해 본인 브랜치(`feature/이름`) 만들기 |
-| 5 | 클래스를 만들어 작업하고 `Git Staging`에서 커밋, 푸시 |
-| 6 | GitHub에서 이슈를 열어 브랜치를 연결하고, 푸시한 뒤 이슈를 닫고 풀리퀘스트로 확인받아 병합 |
+| 1 | 협업용 워크스페이스 폴더를 정해 Eclipse 실행 |
+| 2 | 저장소를 `git clone`한 뒤 `Existing Projects into Workspace`로 열기 |
+| 3 | 원격 브랜치 `origin/develop`을 로컬 브랜치로 받기 |
+| 4 | 본인 브랜치 `feature/이름` 만들기 |
+| 5 | 작업한 뒤 `Git Staging`에서 커밋, 푸시 |
+| 6 | GitHub에서 이슈에 브랜치를 연결하고, 풀리퀘스트로 확인받아 병합한 뒤 이슈 닫기 |
 
 <br>
 
-![](../../.github/images/Eclipse/WorkspaceLauncher.png)
+협업용 폴더를 워크스페이스로 지정해 Eclipse를 연다.
+
+![협업 연습](../../.github/images/Eclipse/WorkspaceLauncher.png)
 
 <br>
 
-![](../../.github/images/Eclipse/ImportExistingProjectsCollab.png)
+`git clone`한 폴더를 프로젝트로 가져온다.
+
+![협업 연습](../../.github/images/Eclipse/ImportExistingProjectsCollab.png)
 
 <br>
 
+원격 브랜치를 체크아웃할 때 `Check out as New Local Branch`를 선택한다.
 
-원격 브랜치를 선택하면 `Check out remote-tracking branch` 창이 나오는데, 작업하려면 새 로컬 브랜치를 만들어야 하므로 `Check out as New Local Branch`를 선택한다. `Check out Commit`은 그 시점의 코드를 확인만 한다.
-
-<br>
-
-![](../../.github/images/Eclipse/CheckoutRemoteBranch.png)
+![협업 연습](../../.github/images/Eclipse/CheckoutRemoteBranch.png)
 
 <br>
 
-![](../../.github/images/Eclipse/CreateBranchFromRemote.png)
+`origin/develop`을 바탕으로 로컬 `develop`을 만든다.
+
+![협업 연습](../../.github/images/Eclipse/CreateBranchFromRemote.png)
 
 <br>
 
+이어서 본인 브랜치 `feature/이름`을 만든다. `Remote Tracking`에서 팀원 브랜치를 확인할 수 있다.
 
-`Git Repositories`의 `Branches`에서 `Local`(내 브랜치와 `master`)과 `Remote Tracking`(`origin/develop`, `origin/master`, 팀원들의 `origin/feature/이름` 브랜치)을 확인할 수 있다. 본인 브랜치에서 클래스를 만들어 커밋한다.
-
-<br>
-
-![](../../.github/images/Eclipse/GitRepositoriesBranches.png)
+![협업 연습](../../.github/images/Eclipse/GitRepositoriesBranches.png)
 
 <br>
 
-![](../../.github/images/Eclipse/CollabCode.png)
+작업한 뒤 `Commit and Push`로 올리고, GitHub에서 풀리퀘스트를 만들어 병합한다.
 
-<br>
+![협업 연습](../../.github/images/Eclipse/CollabCode.png)
 
 <br>
 
@@ -400,10 +412,10 @@ URI가 설정되면 `Save and Push`로 올린다. 커밋 창에서는 `Author`�
 
 <aside>
 
-> Eclipse Team 메뉴: Share Project(.git 생성), Switch To(브랜치), Merge, Show in History <br>
+> Team 메뉴: Share Project(.git 생성), Switch To(브랜치), Merge, Show in History <br>
 Git Repositories와 Git Staging 뷰로 변경 확인과 커밋 <br>
-원격은 Remotes, Create Remote(origin)로 연결하고 토큰으로 인증 <br>
-충돌은 표시(<<<<<<<, =======, >>>>>>>)를 직접 정리하고 커밋 <br>
+원격은 Remotes의 Create Remote(origin)로 연결하고 토큰으로 인증 <br>
+충돌 표시(<<<<<<<, =======, >>>>>>>)를 직접 정리하고 커밋 <br>
 협업: clone, import, 원격 브랜치 check out, 본인 브랜치, 이슈, 풀리퀘스트
 
 </aside>
